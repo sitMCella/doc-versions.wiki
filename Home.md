@@ -14,7 +14,7 @@ On the left panel of the Document page, the following sections are available:
 - Branches
 - Directory
 
-On the Document page content section contains the File Editor component.
+The Document page content section contains the File Editor component.
 
 > ![Document](https://github.com/sitMCella/doc-versions/wiki/images/Document.png)
 
