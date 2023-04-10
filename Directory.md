@@ -1,16 +1,16 @@
-The Directory section on the left panel of the Document Versions application lists the files in a workspace branch.
+The Directory section on the left panel of the Document page lists the files in a workspace branch.
 
 ## Definition
 
-A Directory in a workspace branch corresponds to the last version of the files contained in a workspace from the last commit of a specific branch.
+A Directory in a workspace branch corresponds to the last version of the files contained in the workspace from the last commit of a specific branch.
 
 ## Open File
 
-From the Documents page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
+From the Document page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
 
-From the Documents page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
+From the Document page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
 
-From the Documents page, extend the Directory section on the left panel, then click on the name of one of the available files.
+From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
 
 > ![File Open](https://github.com/sitMCella/doc-versions/wiki/images/File_Open.png)
 
@@ -18,11 +18,11 @@ The application will open the [File Editor](https://github.com/sitMCella/doc-ver
 
 ## Create File
 
-From the Documents page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
+From the Document page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
 
-From the Documents page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
+From the Document page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
 
-From the Documents page, extend the Directory section on the left panel, then click on the "New File" button.
+From the Document page, extend the Directory section on the left panel, then click on the "New File" button.
 
 > ![File Create](https://github.com/sitMCella/doc-versions/wiki/images/File_Create.png)
 

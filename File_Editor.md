@@ -1,12 +1,12 @@
-The File Editor component in the page content shows the content of a selected file.
+The File Editor component in the Document page shows the content of a selected file.
 
 ## Definition
 
-The File Editor component shows the content of a selected file and lets you modify the content of the file.
+The File Editor component shows the content of a selected file and lets you manage the file.
 
 ## Save File
 
-From the Documents page, extend the Directory section on the left panel, then click on the name of one of the available files.
+From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
 
 The application will open the File Editor component, showing the content of the file.
 
@@ -20,7 +20,7 @@ The application will update both the [Branches](https://github.com/sitMCella/doc
 
 ## Delete File
 
-From the Documents page, extend the Directory section on the left panel, then click on the name of one of the available files.
+From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
 
 The application will open the File Editor component, showing the content of the file.
 

@@ -1,20 +1,20 @@
 # Document Versions
 
-Document Versions is a web application that manages the versions of text documents via Git.
+Document Versions is a web application that manages the versions of text documents via Git client.
 In the current version of the application, the files are stored in the local environment.
 
 The following documentation describes the concepts and the features of the Document Versions application.
 
 ## Document
 
-The Document page is the main page, and collects the different components offered by the application.
+The Document page is the main page, and collects the components and features of the application.
 
 On the left panel of the Document page, the following sections are available:
 - Workspaces
 - Branches
 - Directory
 
-The Document page content section contains the File Editor component.
+The content section of the Document page contains the File Editor component.
 
 > ![Document](https://github.com/sitMCella/doc-versions/wiki/images/Document.png)
 
