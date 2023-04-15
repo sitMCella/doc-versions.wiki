@@ -6,7 +6,7 @@ A Directory in a workspace branch corresponds to the last version of the files c
 
 ## Open File
 
-Refer to [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) in order to open the Directory section.
+Refer to the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) pages in order to open the Directory section.
 
 From the Document page, extend the Directory section on the left panel, then click on the name of one of the files.
 
@@ -16,7 +16,7 @@ The application will open the [File Editor](https://github.com/sitMCella/doc-ver
 
 ## Create File
 
-FRefer to [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) in order to open the Directory section.
+Refer to the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) pages in order to open the Directory section.
 
 From the Document page, extend the Directory section on the left panel, then click on the "New File" button.
 
@@ -26,4 +26,4 @@ From the "Create File" panel, specify the name of the File and the file extensio
 
 The application will open the file in the [File Editor](https://github.com/sitMCella/doc-versions/wiki/File_Editor) component.
 
-The application currently supports the TXT, RTF and MD file extensions.
+The application currently supports TXT, RTF and MD file extensions.

@@ -17,8 +17,8 @@ From the Document page, extend the Branches section on the left panel, then sele
 
 The application will open the [Directory](https://github.com/sitMCella/doc-versions/wiki/Directory) section on the left panel, showing the list of files in the selected workspace branch.
 
+The application will also update the [History](https://github.com/sitMCella/doc-versions/wiki/History) section on the right panel.
+
 The current version of the Document Versions application will always show the files in the Directory associated to the last commit of the selected branch.
 
-The current version of the Document Versions application manages only text files. Directories and other file formats are currently not supported.
-
-The application will also update the [History](https://github.com/sitMCella/doc-versions/wiki/History) section on the right panel.
+In addition, the application manages only text files. Directories and other file formats are currently not supported.

@@ -1,4 +1,4 @@
-The File Editor component in the Document page manages a selected file.
+The File Editor component in the Document page manages a file.
 
 ## Definition
 
@@ -6,9 +6,9 @@ The File Editor component shows the content of a selected file and lets you edit
 
 ## Edit File
 
-The File Editor component shows a different header for simple text files (with TXT and MD extensions) and Rich Text Files (with RTF extension).
+The File Editor component shows a different header between files with TXT and MD extensions, and Rich Text Files (with RTF extension).
 
-For simple text files, the user can select the Font Family and Font size from the header of the File Editor.
+For simple text files (with TXT and MD extensions), the user can select the Font Family and Font size from the header of the File Editor.
 The font style will be applied just on the File Editor. The Save action will not retain the font style.
 
 > ![Document](https://github.com/sitMCella/doc-versions/wiki/images/File_Edit1.png)

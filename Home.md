@@ -1,6 +1,6 @@
 # Document Versions
 
-Document Versions is a web application that manages the versions of text documents via Git client.
+Document Versions is a web application that manages text documents and their versions via Git client.
 In the current version of the application, the files are stored in the local environment.
 
 The following documentation describes the concepts and the features of the Document Versions application.
