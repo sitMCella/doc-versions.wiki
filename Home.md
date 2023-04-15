@@ -14,6 +14,9 @@ On the left panel of the Document page, the following sections are available:
 - Branches
 - Directory
 
+On the right panel of the Document page, the following sections are available:
+- History
+
 The content section of the Document page contains the File Editor component.
 
 > ![Document](https://github.com/sitMCella/doc-versions/wiki/images/Document.png)
@@ -27,6 +30,10 @@ The [Workspace](https://github.com/sitMCella/doc-versions/wiki/Workspace) page d
 ## Branch
 
 The [Branch](https://github.com/sitMCella/doc-versions/wiki/Branch) page describes the Branch features.
+
+## History
+
+The [History](https://github.com/sitMCella/doc-versions/wiki/History) page describes the History features.
 
 ## Directory
 

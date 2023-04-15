@@ -6,11 +6,9 @@ A Directory in a workspace branch corresponds to the last version of the files c
 
 ## Open File
 
-From the Document page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
+Refer to [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) in order to open the Directory section.
 
-From the Document page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
-
-From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
+From the Document page, extend the Directory section on the left panel, then click on the name of one of the files.
 
 > ![File Open](https://github.com/sitMCella/doc-versions/wiki/images/File_Open.png)
 
@@ -18,9 +16,7 @@ The application will open the [File Editor](https://github.com/sitMCella/doc-ver
 
 ## Create File
 
-From the Document page, extend the [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace) section on the left panel, then click on the name of one of the available workspaces.
-
-From the Document page, extend the [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) section on the left panel, then click on the name of one of the available commits in one of the branches.
+FRefer to [Branches](https://github.com/sitMCella/doc-versions/wiki/Branche) and [History](https://github.com/sitMCella/doc-versions/wiki/History) in order to open the Directory section.
 
 From the Document page, extend the Directory section on the left panel, then click on the "New File" button.
 
@@ -29,3 +25,5 @@ From the Document page, extend the Directory section on the left panel, then cli
 From the "Create File" panel, specify the name of the File and the file extension, then click on the button "Save".
 
 The application will open the file in the [File Editor](https://github.com/sitMCella/doc-versions/wiki/File_Editor) component.
+
+The application currently supports the TXT, RTF and MD file extensions.

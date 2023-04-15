@@ -1,12 +1,26 @@
-The File Editor component in the Document page shows the content of a selected file.
+The File Editor component in the Document page manages a selected file.
 
 ## Definition
 
-The File Editor component shows the content of a selected file and lets you manage the file.
+The File Editor component shows the content of a selected file and lets you edit and manage the file.
+
+## Edit File
+
+The File Editor component shows a different header for simple text files (with TXT and MD extensions) and Rich Text Files (with RTF extension).
+
+For simple text files, the user can select the Font Family and Font size from the header of the File Editor.
+The font style will be applied just on the File Editor. The Save action will not retain the font style.
+
+> ![Document](https://github.com/sitMCella/doc-versions/wiki/images/File_Edit1.png)
+
+For a Rich Text File, the File Editor header will provide an extensive set of font and document style formats.
+The style will be applied just on the File Editor. The Save action will retain the font and document style.
+
+> ![Document](https://github.com/sitMCella/doc-versions/wiki/images/File_Edit2.png)
 
 ## Save File
 
-From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
+Refer to the [Directory](https://github.com/sitMCella/doc-versions/wiki/Directory) page in order to open a file or create a new file.
 
 The application will open the File Editor component, showing the content of the file.
 
@@ -20,7 +34,7 @@ The application will update both the [Branches](https://github.com/sitMCella/doc
 
 ## Delete File
 
-From the Document page, extend the Directory section on the left panel, then click on the name of one of the available files.
+Refer to the [Directory](https://github.com/sitMCella/doc-versions/wiki/Directory) page in order to open a file.
 
 The application will open the File Editor component, showing the content of the file.
 
