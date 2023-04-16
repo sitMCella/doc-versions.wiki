@@ -16,12 +16,13 @@ On the left panel of the Document page, the following sections are available:
 
 On the right panel of the Document page, the following sections are available:
 - History
+- Theme mode (light, dark)
 
 The content section of the Document page contains the File Editor component.
 
 > ![Document](https://github.com/sitMCella/doc-versions/wiki/images/Document.png)
 
-The following sections describe the functionalities exposed from each component.
+The following pages describe the functionalities exposed from each component.
 
 ## Workspace
 
