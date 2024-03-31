@@ -10,7 +10,7 @@ The following documentation describes the concepts and the features of the Docum
 The Document page is the main page, and collects the components and features of the application.
 
 On the left panel of the Document page, the following sections are available:
-- [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace
+- [Workspaces](https://github.com/sitMCella/doc-versions/wiki/Workspace)
 - [Branches](https://github.com/sitMCella/doc-versions/wiki/Branch)
 - [Directory](https://github.com/sitMCella/doc-versions/wiki/Directory)
 
